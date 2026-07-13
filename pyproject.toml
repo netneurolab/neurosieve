@@ -1,0 +1,18 @@
+[project]
+name = "neurosieve"
+version = "0.1.0"
+description = "NeuroSieve: LLM-filtered neurosynth meta-analytic maps"
+requires-python = ">=3.10"
+dependencies = [
+    "joblib",
+    "mistralai",
+    "pandas",
+    "numpy",
+    "nibabel",
+    "netneurotools",
+    "neurosynth",
+]
+
+[tool.uv.sources]
+neurosynth = { git = "https://github.com/liuzhenqi77/neurosynth" }
+netneurotools = { git = "https://github.com/netneurolab/netneurotools" }
