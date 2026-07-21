@@ -17,10 +17,10 @@ This pipeline refines the standard Neurosynth workflow by:
 1. **LLM classification** — each term–paper pair is scored by Mistral as
    `primary_condition`, `contrast_condition`, `background_only`, or `absent`.
 2. **Filtered meta-analyses** — three variants are generated per term:
-   - `_orig` — all studies Neurosynth associates with the term (standard).
-   - `_strict` — intersection of Neurosynth studies **and** LLM high-confidence
-     `primary_condition`.
-   - `_extended` — all LLM high-confidence `primary_condition` studies.
+   - `_orig` — all studies that Neurosynth associates with the term (standard).
+   - `_strict` — among the studies selected by the original NeuroSynth text-processing, **only** LLM high-confidence
+     `primary_condition` studies are retained.
+   - `_extended` — all studies that LLM assigns high-confidence `primary_condition` to, across the entire NeuroSynth corpus.
 3. **Surface projection** — z-maps are projected to `fsaverage7` surface space.
 4. **Parcellation** — surface maps are reduced to the Desikan-Killiany atlas.
 
